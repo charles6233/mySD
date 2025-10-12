@@ -1,0 +1,75 @@
+* {
+	margin:0;
+	padding:0;
+}
+.hdr {
+	padding-bottom: 14px;
+}
+ body {
+	 font-family: 'Ubuntu';
+	 
+ }
+.main {
+	display:grid;
+	grid-template-columns:1fr 1fr 1fr;
+}
+
+h1, h2 {
+	color: #999;
+	margin: 1rem 0;
+	text-align: center;
+}
+
+section.demo1 {
+	display: flex;
+	flex-wrap:wrap;
+	justify-content: center;
+	gap: 1rem;
+
+}
+
+.div1 {
+	border: solid 8px rgba(13,149,215, .5);
+	padding: 1rem;
+	text-align: center;
+	background-image: url('emily1.png');
+	color:#91ADC8;
+	 background-size:cover;
+	 border-radius:10px;
+	
+}
+.div1 p {
+	font-size: 1.8rem;
+	
+	
+}
+/* border box is the normal, just using it here to show differences*/
+.div1:nth-child(1) {
+	background-clip:border-box;
+}
+.div1:nth-child(2) {
+	background-clip:padding-box;
+}
+.div1:nth-child(3) {
+	background-clip:content-box;
+	
+}
+.div1:nth-child(3) p {
+	padding: 10px; 
+	}
+
+.box3 {
+	border: solid 1px #C0C0C0;
+	
+}
+.box3 h1 {
+	color: hsl(208, 65%, 62%);
+	font-size:2rem, 10vw, 5rem;
+	line-height: 1;
+	font-weight: 900;
+	text-transform: uppercase;
+	background-image: repeating-conic-gradient(#FF9999 10%, #B2FF66 20%);
+	background-size:cover;
+	-webkit-background-clip:text;
+	color:transparent;
+}
