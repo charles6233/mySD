@@ -1,2 +1,2 @@
 # hello_test
-setting up git
+I am doing an online github tute 
